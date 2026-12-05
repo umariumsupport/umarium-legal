@@ -2,32 +2,94 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#50225c">
+  <meta name="description" content="Умариум — 12 мини-игр на память, внимание и логику. Скачать для Android в Google Play и RuStore.">
   <title>Умариум: память и логика</title>
-  <meta name="description" content="Короткие игры на память, внимание и логику. Умариум в RuStore, документы приложения и поддержка.">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/png" href="site-icon.png">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #302138;
+      background: #fbf7f3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: clamp(24px, 7vh, 72px) 20px;
+      background: linear-gradient(160deg, #f6f3fa, #fff8ef);
+    }
+    main {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 48px);
+      border: 1px solid #e7dfea;
+      border-radius: 28px;
+      background: white;
+      box-shadow: 0 14px 48px #50225c09;
+      overflow-wrap: anywhere;
+    }
+    .icon { display: block; border-radius: 20px; }
+    .platform, .edition { margin: 22px 0 10px; color: #695b6d; font-size: 14px; line-height: 1.5; }
+    h1 { margin: 0; font-size: clamp(34px, 7vw, 46px); line-height: 1.15; letter-spacing: -.025em; }
+    .lead { max-width: 390px; margin: 18px 0 12px; font-size: clamp(21px, 4.5vw, 25px); line-height: 1.4; font-weight: 600; text-wrap: balance; }
+    .description { margin: 0; color: #695b6d; font-size: 17px; line-height: 1.65; }
+    a { color: #5e346d; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #84509a; outline-offset: 4px; }
+    .stores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 28px 0 32px; }
+    .store {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 12px 18px;
+      border: 1px solid #50225c;
+      border-radius: 14px;
+      background: #50225c;
+      color: white;
+      font-size: 17px;
+      line-height: 1.45;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .secondary { border-color: #d7b47e; background: #fff8ed; color: #422637; }
+    @media (hover: hover) {
+      .store:hover { background: #653172; }
+      .secondary:hover { background: #fff0d9; }
+    }
+    .support { padding-top: 24px; border-top: 1px solid #ece5ee; }
+    h2 { margin: 0 0 8px; font-size: 16px; line-height: 1.5; font-weight: 600; }
+    .support a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 0; line-height: 1.5; }
+    .documents { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 16px; font-size: 15px; }
+    @media (max-width: 420px) {
+      body { padding: 20px 12px; }
+      main { border-radius: 22px; }
+      .stores { grid-template-columns: 1fr; }
+    }
+    @media (forced-colors: active) { main, .store { border-color: CanvasText; } }
+  </style>
 </head>
 <body>
-<main>
-  <header><a href="index.html">Умариум</a></header>
-  <h1>Умариум: память и логика</h1>
-  <p>Короткие игры для любопытного ума.</p>
-  <p class="store-actions"><a class="store-button" href="https://www.rustore.ru/catalog/app/ru.braingames.memoryfive">Установить из RuStore</a></p>
-  <section aria-labelledby="documents-title">
-    <h2 id="documents-title">Документы</h2>
-    <ul>
-      <li><a href="privacy-policy.html">Политика конфиденциальности</a></li>
-      <li><a href="terms-of-use.html">Условия использования</a></li>
-    </ul>
-  </section>
-  <p>По вопросам приложения и данных: <a href="mailto:umarium.support@gmail.com">umarium.support@gmail.com</a>.</p>
-  <footer><nav aria-label="Документы и поддержка">
-    <a href="privacy-policy.html">Политика конфиденциальности</a>
-    <a href="terms-of-use.html">Условия использования</a>
-    <a href="mailto:umarium.support@gmail.com">Поддержка</a>
-  </nav></footer>
-</main>
+  <main>
+    <img class="icon" src="site-icon.png" width="80" height="80" alt="">
+    <p class="platform">Для Android 9 и новее</p>
+    <h1>Умариум</h1>
+    <p class="lead">Игры на память, внимание и логику.</p>
+    <p class="description">Выберите одну из 12 мини-игр или пройдите тренировку дня.</p>
+    <nav class="stores" aria-label="Скачать игру">
+      <a class="store" href="https://play.google.com/store/apps/details?id=ru.braingames.memoryfive">Google Play</a>
+      <a class="store secondary" href="https://www.rustore.ru/catalog/app/ru.braingames.memoryfive">RuStore</a>
+    </nav>
+    <section class="support" aria-labelledby="support-title">
+      <h2 id="support-title">Поддержка</h2>
+      <a href="mailto:umarium.support@gmail.com">umarium.support@gmail.com</a>
+      <nav class="documents" aria-label="Документы">
+        <a href="privacy-policy.html">Политика конфиденциальности</a>
+        <a href="terms-of-use.html">Условия использования</a>
+      </nav>
+    </section>
+  </main>
 </body>
 </html>
